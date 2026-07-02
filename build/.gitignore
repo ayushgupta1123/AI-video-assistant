@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# App-generated data (never commit user media or vector data)
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*_chunk_*.wav
+*_sv_*.wav
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
