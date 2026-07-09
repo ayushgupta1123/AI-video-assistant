@@ -9,6 +9,8 @@ load_dotenv()
 
 
 def run_pipeline(source: str, language: str = "english") -> dict:
+
+    
     print("Starting EchoScribe AI pipeline...")
     temp_files = []
     try:
@@ -21,6 +23,7 @@ def run_pipeline(source: str, language: str = "english") -> dict:
         title = generate_title(transcript)
         summary = summarize(transcript)
         action_items = extract_action_items(transcript)
+
         decisions = extract_key_decisions(transcript)
         questions = extract_questions(transcript)
         rag_chain = build_rag_chain(transcript)
